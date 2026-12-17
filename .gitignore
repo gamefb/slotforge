@@ -1,0 +1,16 @@
+# Godot 4
+.godot/
+*.translation
+export_presets.cfg
+
+# .NET build output
+bin/
+obj/
+.mono/
+mono_crash.*.json
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
